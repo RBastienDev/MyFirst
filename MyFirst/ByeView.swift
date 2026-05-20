@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ByeView: View {
     var body: some View {
-        Text("Bye, bye, world!")
+        Text("Bye, bye, wonderful stinking world!")
     }
 }
 
